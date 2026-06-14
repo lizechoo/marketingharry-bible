@@ -1,0 +1,1211 @@
+{
+ "by_type": {
+  "Sidecar": {
+   "count": 577,
+   "likes": {
+    "n": 577,
+    "min": 79,
+    "median": 1078,
+    "mean": 1652.0,
+    "p90": 3425,
+    "max": 16691
+   },
+   "comments": {
+    "n": 577,
+    "min": 21,
+    "median": 224,
+    "mean": 338.1,
+    "p90": 523,
+    "max": 7630
+   },
+   "eng": {
+    "n": 577,
+    "min": 194,
+    "median": 2388,
+    "mean": 3342.5,
+    "p90": 6206,
+    "max": 47374
+   }
+  },
+  "Image": {
+   "count": 338,
+   "likes": {
+    "n": 338,
+    "min": 74,
+    "median": 1018.5,
+    "mean": 1550.6,
+    "p90": 3083,
+    "max": 26391
+   },
+   "comments": {
+    "n": 338,
+    "min": 12,
+    "median": 188.5,
+    "mean": 204.6,
+    "p90": 355,
+    "max": 1309
+   },
+   "eng": {
+    "n": 338,
+    "min": 159,
+    "median": 2023.5,
+    "mean": 2573.6,
+    "p90": 4925,
+    "max": 28566
+   }
+  },
+  "Video": {
+   "count": 85,
+   "likes": {
+    "n": 85,
+    "min": 105,
+    "median": 899,
+    "mean": 2848.9,
+    "p90": 3920,
+    "max": 50728
+   },
+   "comments": {
+    "n": 85,
+    "min": 11,
+    "median": 190,
+    "mean": 303.3,
+    "p90": 792,
+    "max": 1744
+   },
+   "eng": {
+    "n": 85,
+    "min": 160,
+    "median": 1875,
+    "mean": 4365.4,
+    "p90": 8314,
+    "max": 58923
+   }
+  }
+ },
+ "carousel_slidecount_vs_eng": {
+  "2": {
+   "n": 24,
+   "median_eng": 2464.0
+  },
+  "3": {
+   "n": 7,
+   "median_eng": 1015
+  },
+  "4": {
+   "n": 4,
+   "median_eng": 3130.0
+  },
+  "5": {
+   "n": 4,
+   "median_eng": 2118.0
+  },
+  "6": {
+   "n": 7,
+   "median_eng": 1887
+  },
+  "7": {
+   "n": 19,
+   "median_eng": 2560
+  },
+  "8": {
+   "n": 55,
+   "median_eng": 2462
+  },
+  "9": {
+   "n": 144,
+   "median_eng": 2214.0
+  },
+  "10": {
+   "n": 224,
+   "median_eng": 2558.0
+  },
+  "11": {
+   "n": 49,
+   "median_eng": 1762
+  },
+  "12": {
+   "n": 19,
+   "median_eng": 2301
+  },
+  "13": {
+   "n": 11,
+   "median_eng": 1868
+  },
+  "14": {
+   "n": 2,
+   "median_eng": 3593.0
+  },
+  "15": {
+   "n": 2,
+   "median_eng": 1729.0
+  },
+  "16": {
+   "n": 3,
+   "median_eng": 2794
+  },
+  "18": {
+   "n": 2,
+   "median_eng": 824.0
+  },
+  "20": {
+   "n": 1,
+   "median_eng": 13198
+  }
+ },
+ "caption_len_vs_eng": {
+  "0-100": {
+   "n": 200,
+   "median_eng": 988.0
+  },
+  "1000+": {
+   "n": 115,
+   "median_eng": 2312
+  },
+  "100-300": {
+   "n": 80,
+   "median_eng": 1522.0
+  },
+  "600-1000": {
+   "n": 275,
+   "median_eng": 2633
+  },
+  "300-600": {
+   "n": 330,
+   "median_eng": 2558.0
+  }
+ },
+ "top_hooks": [
+  {
+   "eng": 58923,
+   "hook": "Comment BOT24 for more tools + AI prompts \ud83e\udd16",
+   "url": "https://www.instagram.com/p/C6DQGODie64/"
+  },
+  {
+   "eng": 47374,
+   "hook": "Comment \"BOOK\" and get my practical Instagram guide",
+   "url": "https://www.instagram.com/p/C1Yv9aaPIRs/"
+  },
+  {
+   "eng": 46331,
+   "hook": "15 Effective Story Ideas Below \ud83d\udc47",
+   "url": "https://www.instagram.com/p/CzLIgQ2tB55/"
+  },
+  {
+   "eng": 41638,
+   "hook": "The truth about content creation after 20,000+ posts\u2026",
+   "url": "https://www.instagram.com/p/DEHK48SPh9m/"
+  },
+  {
+   "eng": 28708,
+   "hook": "A few more details on the New Instagram \ud83d\udc47",
+   "url": "https://www.instagram.com/p/DJs-7y6sV4u/"
+  },
+  {
+   "eng": 28566,
+   "hook": "Here\u2019s what I found after 10,000 hours studying IG\ud83d\udc47",
+   "url": "https://www.instagram.com/p/DCdmTMqvZJ2/"
+  },
+  {
+   "eng": 24006,
+   "hook": "Comment \u201cBOT24\u201d& get your free AI guide \ud83d\udcac",
+   "url": "https://www.instagram.com/p/C3W6-_YtX8a/"
+  },
+  {
+   "eng": 22505,
+   "hook": "20+ posts per week in 1 hour per day...",
+   "url": "https://www.instagram.com/p/C4fBJkEI4-U/"
+  },
+  {
+   "eng": 22400,
+   "hook": "If you want to grow on IG in 2026 - it's not enough to post, you need...",
+   "url": "https://www.instagram.com/p/DTCeJD6jOzq/"
+  },
+  {
+   "eng": 20470,
+   "hook": "Stop using AI wrong\u2026",
+   "url": "https://www.instagram.com/p/DLmAY3RqKoH/"
+  },
+  {
+   "eng": 20253,
+   "hook": "The truth behind viral reels \ud83d\udc47",
+   "url": "https://www.instagram.com/p/C3hOcUQNUsN/"
+  },
+  {
+   "eng": 19356,
+   "hook": "Here\u2019s what most people don\u2019t get about IG \ud83d\udc47",
+   "url": "https://www.instagram.com/p/C26lPWgCmAb/"
+  },
+  {
+   "eng": 19040,
+   "hook": "Comment \u201cBIO24\u201d and get your free guide\ud83d\udcac",
+   "url": "https://www.instagram.com/p/C3E5ZSeCzrV/"
+  },
+  {
+   "eng": 18930,
+   "hook": "7 lessons from 7M followers on Instagram...",
+   "url": "https://www.instagram.com/p/DGhqlNStudK/"
+  },
+  {
+   "eng": 18373,
+   "hook": "Here's a super quick way to level up your content \u2705",
+   "url": "https://www.instagram.com/p/C6vGzgJMp-k/"
+  },
+  {
+   "eng": 18241,
+   "hook": "\ud83d\ude80 The ULTIMATE Instagram Guide for 2025 is HERE! \ud83d\ude80",
+   "url": "https://www.instagram.com/p/DFqUtiaxm2l/"
+  },
+  {
+   "eng": 17790,
+   "hook": "Instagram in 2025 is not what you expect\u2026",
+   "url": "https://www.instagram.com/p/DK1FFtPiVS4/"
+  },
+  {
+   "eng": 17455,
+   "hook": "People pay me thousands for this strategy \ud83d\udc47",
+   "url": "https://www.instagram.com/p/C6xrJ0SC9OK/"
+  },
+  {
+   "eng": 17057,
+   "hook": "Comment \"MAIL\" to join the newsletter\ud83d\udcac",
+   "url": "https://www.instagram.com/p/C2T-PVfoenc/"
+  },
+  {
+   "eng": 14998,
+   "hook": "How I posted every day for 1400 days\u2026",
+   "url": "https://www.instagram.com/p/C34ZPLCCoSm/"
+  },
+  {
+   "eng": 14897,
+   "hook": "I\u2019ve spent 6+ years mastering carousels\u2026",
+   "url": "https://www.instagram.com/p/DWyF5ujDoIp/"
+  },
+  {
+   "eng": 14721,
+   "hook": "The difference between Ugly and Viral IG Carousels\u2026",
+   "url": "https://www.instagram.com/p/DV8IjYyDBul/"
+  },
+  {
+   "eng": 14691,
+   "hook": "Instagram has changed\u2026",
+   "url": "https://www.instagram.com/p/DVGGcVnjOX7/"
+  },
+  {
+   "eng": 13763,
+   "hook": "100+ posts per week in 1 hour per day...",
+   "url": "https://www.instagram.com/p/DFuKso-KioL/"
+  },
+  {
+   "eng": 13721,
+   "hook": "Save this ultimate guide to Instagram post sizes for 2026",
+   "url": "https://www.instagram.com/p/DSeavjZjGOq/"
+  },
+  {
+   "eng": 13250,
+   "hook": "I got over 160,000 followers in 2023, here's how....",
+   "url": "https://www.instagram.com/p/C24BYASKOnU/"
+  },
+  {
+   "eng": 13198,
+   "hook": "Look no further for all the best tips that @marketingharry and @thelucasokeefe have to offer.",
+   "url": "https://www.instagram.com/p/DBjShKJA7ix/"
+  },
+  {
+   "eng": 12130,
+   "hook": "Instantly get more engagement on your next post...",
+   "url": "https://www.instagram.com/p/DP8FXBwimkt/"
+  },
+  {
+   "eng": 12120,
+   "hook": "F*%k Quality content \u2013 \u200b\u200bdo this instead\ud83d\udc47",
+   "url": "https://www.instagram.com/p/CyFf8brti-d/"
+  },
+  {
+   "eng": 11795,
+   "hook": "I wish more creators understood this about social media growth\u2026",
+   "url": "https://www.instagram.com/p/DN7VgUZDI10/"
+  },
+  {
+   "eng": 11668,
+   "hook": "The truth about content creation after growing 1.5M followers\ud83d\udc47",
+   "url": "https://www.instagram.com/p/DLxUr9pi-0I/"
+  },
+  {
+   "eng": 11245,
+   "hook": "STOP wasting money on marketing tools | Part 3 \ud83d\uded1",
+   "url": "https://www.instagram.com/p/CxXJltIKHpk/"
+  },
+  {
+   "eng": 11136,
+   "hook": "\"The secret to viral content is...",
+   "url": "https://www.instagram.com/p/C-dWMsuoe87/"
+  },
+  {
+   "eng": 10911,
+   "hook": "I've made over 20,000 posts on social media\u2026",
+   "url": "https://www.instagram.com/p/DIndbfxKSZg/"
+  },
+  {
+   "eng": 10889,
+   "hook": "Comment \u201cBIO24\u201d & get my free guide \u26a0\ufe0f",
+   "url": "https://www.instagram.com/p/C2y312yCtgt/"
+  },
+  {
+   "eng": 10831,
+   "hook": "Part 2 - LIVE on my PROFILE - 7 lessons from growing 7M Instagram followers",
+   "url": "https://www.instagram.com/p/DPvO_bhDErd/"
+  },
+  {
+   "eng": 10727,
+   "hook": "Instagram is changing (here\u2019s the future)",
+   "url": "https://www.instagram.com/p/DNFRP5cNZow/"
+  },
+  {
+   "eng": 10332,
+   "hook": "Comment \u201cVIRAL\u201d& get your free IDEAS guide \ud83d\udcac",
+   "url": "https://www.instagram.com/p/C6QNR5iiNte/"
+  },
+  {
+   "eng": 9449,
+   "hook": "Comment \u201cAI\u201d and I will send you my 26 AI marketing prompts to create better content, faster",
+   "url": "https://www.instagram.com/p/DOnEHw-DD-B/"
+  },
+  {
+   "eng": 9333,
+   "hook": "Check your Instagram Level \u2705",
+   "url": "https://www.instagram.com/p/C2eSP8Jo_Ml/"
+  }
+ ],
+ "top_hook_opener_words": [
+  [
+   "the",
+   90
+  ],
+  [
+   "stop",
+   83
+  ],
+  [
+   "comment",
+   71
+  ],
+  [
+   "ive",
+   60
+  ],
+  [
+   "save",
+   51
+  ],
+  [
+   "heres",
+   43
+  ],
+  [
+   "i",
+   43
+  ],
+  [
+   "what",
+   37
+  ],
+  [
+   "if",
+   31
+  ],
+  [
+   "instagram",
+   31
+  ],
+  [
+   "how",
+   29
+  ],
+  [
+   "most",
+   28
+  ],
+  [
+   "lessons",
+   26
+  ],
+  [
+   "things",
+   24
+  ],
+  [
+   "this",
+   19
+  ],
+  [
+   "your",
+   14
+  ],
+  [
+   "you",
+   11
+  ],
+  [
+   "use",
+   9
+  ],
+  [
+   "tips",
+   8
+  ],
+  [
+   "ai",
+   8
+  ],
+  [
+   "dont",
+   8
+  ],
+  [
+   "posts",
+   7
+  ],
+  [
+   "share",
+   7
+  ],
+  [
+   "people",
+   6
+  ],
+  [
+   "posting",
+   6
+  ]
+ ],
+ "hashtag_top_by_freq": [
+  [
+   "socialmediamarketing",
+   258
+  ],
+  [
+   "marketing",
+   247
+  ],
+  [
+   "digitalmarketing",
+   247
+  ],
+  [
+   "branding",
+   148
+  ],
+  [
+   "instagramtips",
+   99
+  ],
+  [
+   "personalbranding",
+   81
+  ],
+  [
+   "contentcreation",
+   80
+  ],
+  [
+   "instagramgrowth",
+   77
+  ],
+  [
+   "contentcreator",
+   38
+  ],
+  [
+   "marketingdigital",
+   30
+  ],
+  [
+   "contentmarketing",
+   16
+  ],
+  [
+   "aitools",
+   14
+  ],
+  [
+   "ai",
+   12
+  ],
+  [
+   "marketingtools",
+   11
+  ],
+  [
+   "igtips",
+   9
+  ],
+  [
+   "instagrammarketing",
+   7
+  ],
+  [
+   "videoediting",
+   7
+  ],
+  [
+   "contentideas",
+   6
+  ],
+  [
+   "manychatpartner",
+   5
+  ],
+  [
+   "contentstrategy",
+   5
+  ],
+  [
+   "aimarketing",
+   5
+  ],
+  [
+   "carousel",
+   4
+  ],
+  [
+   "contentcreationtips",
+   4
+  ],
+  [
+   "psychology",
+   4
+  ],
+  [
+   "videomarketing",
+   4
+  ],
+  [
+   "graphicdesign",
+   4
+  ],
+  [
+   "design",
+   4
+  ],
+  [
+   "instagramreels",
+   4
+  ],
+  [
+   "personalbrand",
+   3
+  ],
+  [
+   "storyideas",
+   3
+  ]
+ ],
+ "hashtag_count_stats": {
+  "n": 1000,
+  "min": 0,
+  "median": 0.0,
+  "mean": 1.6,
+  "p90": 6,
+  "max": 16
+ },
+ "posts_per_month": {
+  "2023-09": 20,
+  "2023-10": 26,
+  "2023-11": 30,
+  "2023-12": 23,
+  "2024-01": 30,
+  "2024-02": 26,
+  "2024-03": 29,
+  "2024-04": 30,
+  "2024-05": 32,
+  "2024-06": 24,
+  "2024-07": 31,
+  "2024-08": 36,
+  "2024-09": 30,
+  "2024-10": 30,
+  "2024-11": 25,
+  "2024-12": 29,
+  "2025-01": 29,
+  "2025-02": 27,
+  "2025-03": 29,
+  "2025-04": 28,
+  "2025-05": 30,
+  "2025-06": 30,
+  "2025-07": 30,
+  "2025-08": 30,
+  "2025-09": 28,
+  "2025-10": 29,
+  "2025-11": 30,
+  "2025-12": 31,
+  "2026-01": 31,
+  "2026-02": 28,
+  "2026-03": 32,
+  "2026-04": 30,
+  "2026-05": 55,
+  "2026-06": 22
+ },
+ "dow_counts": {
+  "Thu": 141,
+  "Wed": 142,
+  "Fri": 145,
+  "Sat": 145,
+  "Sun": 132,
+  "Mon": 148,
+  "Tue": 147
+ },
+ "hour_counts_utc": {
+  "1": 1,
+  "3": 1,
+  "4": 7,
+  "5": 393,
+  "6": 368,
+  "7": 16,
+  "8": 54,
+  "9": 52,
+  "10": 14,
+  "11": 12,
+  "12": 14,
+  "13": 23,
+  "14": 29,
+  "15": 10,
+  "16": 2,
+  "17": 1,
+  "18": 3
+ },
+ "top_posts": [
+  {
+   "eng": 58923,
+   "likes": 50728,
+   "comments": 1639,
+   "type": "Video",
+   "caption": "Comment BOT24 for more tools + AI prompts \ud83e\udd16\n\nIt used to take me 8+ hours per post; now I make 8 posts before 9 AM \n \nIt is largely because I have developed processes around the tools I use\u2026\n\nAnd in recent years, with the surge of AI tools creation has become even easier \n\nBut bec",
+   "url": "https://www.instagram.com/p/C6DQGODie64/"
+  },
+  {
+   "eng": 47374,
+   "likes": 9224,
+   "comments": 7630,
+   "type": "Sidecar",
+   "caption": "Comment \"BOOK\" and get my practical Instagram guide\n\nFor someone struggling to grow on Instagram, it may seem like organic marketing is dead\n\nBut in fact, as long as you understand what you are doing, growth is quite predictable\n\nIn this post, I've shared the exact 30 steps I'd t",
+   "url": "https://www.instagram.com/p/C1Yv9aaPIRs/"
+  },
+  {
+   "eng": 46331,
+   "likes": 44386,
+   "comments": 389,
+   "type": "Video",
+   "caption": "15 Effective Story Ideas Below \ud83d\udc47\n\nStories are your door to connecting with your followers...\n\nI\u2019ve personally spoken with Meta on the power of stories for:\n\n\u2705Monetisation\n\u2705Increasing your post-engagement*\n\u2705Building a more relatable personal brand\n\nSo, if you\u2019d like to make money ",
+   "url": "https://www.instagram.com/p/CzLIgQ2tB55/"
+  },
+  {
+   "eng": 41638,
+   "likes": 15688,
+   "comments": 5190,
+   "type": "Sidecar",
+   "caption": "The truth about content creation after 20,000+ posts\u2026\n\nI\u2019ve spent the last decade preaching this one thing to anyone who\u2019d listen:\n\nStrategy is everything. \n\nSure, organic social media is unpredictable\n\nBut if your content strategy is also unpredictable all chaos breaks loose\n\nIn",
+   "url": "https://www.instagram.com/p/DEHK48SPh9m/"
+  },
+  {
+   "eng": 28708,
+   "likes": 9563,
+   "comments": 3829,
+   "type": "Sidecar",
+   "caption": "A few more details on the New Instagram \ud83d\udc47\n\nInstagram has always been an adaptive platform\n\nIt isn\u2019t afraid to tweak its product to satisfy user demand\n\nLook at stories or the removal of IGTV\u2026\n\nIn this post, I have highlighted the changes since 2020\n\nMost of them are straightforwa",
+   "url": "https://www.instagram.com/p/DJs-7y6sV4u/"
+  },
+  {
+   "eng": 28566,
+   "likes": 26391,
+   "comments": 435,
+   "type": "Image",
+   "caption": "Here\u2019s what I found after 10,000 hours studying IG\ud83d\udc47\n\nIn the past decade of me doing marketing, social media has changed a ton...\n\nContrary to popular belief, change is good. Let me explain:\n\nChange comes from users\n\nShort-form vertical videos became popular because users loved th",
+   "url": "https://www.instagram.com/p/DCdmTMqvZJ2/"
+  },
+  {
+   "eng": 24006,
+   "likes": 1726,
+   "comments": 4456,
+   "type": "Sidecar",
+   "caption": "Comment \u201cBOT24\u201d& get your free AI guide \ud83d\udcac\n\nStop using ChatGPT like a beginner; use this and become an AI PRO:\n\n\ud83d\udc49 3 proven SALES prompts\n\u2705 Sell with ease on social\n\n\ud83d\udc49 3 powerful COPY prompts\n\u2705 Write hypnotic posts\n\n\ud83d\udc49 4 viral IG MARKETING prompts \n\u2705 Grow your Instagram empire\n\n\ud83d\udc49 Cu",
+   "url": "https://www.instagram.com/p/C3W6-_YtX8a/"
+  },
+  {
+   "eng": 22505,
+   "likes": 4975,
+   "comments": 3506,
+   "type": "Sidecar",
+   "caption": "20+ posts per week in 1 hour per day...\n\nIn the beginning, a single post used to take me hours\n\nI couldn't imagine creating 2 posts per day let alone posting 20 a week\n\nI vividly remember my routine: \n\n- I woke up around 7AM\n- I started work immediately\n- And if I was lucky I fin",
+   "url": "https://www.instagram.com/p/C4fBJkEI4-U/"
+  },
+  {
+   "eng": 22400,
+   "likes": 6450,
+   "comments": 3190,
+   "type": "Sidecar",
+   "caption": "If you want to grow on IG in 2026 - it's not enough to post, you need...",
+   "url": "https://www.instagram.com/p/DTCeJD6jOzq/"
+  },
+  {
+   "eng": 20470,
+   "likes": 7835,
+   "comments": 2527,
+   "type": "Sidecar",
+   "caption": "Stop using AI wrong\u2026\n\r\nMost people use ChatGPT like it\u2019s 2022\r\n(no wonder their content reeks of AI)\n\r\nThey use vague and boring inputs\r\nThat\u2019s why they produce boring outputs\n\r\nAI isn\u2019t magic. It\u2019s a tool you have to learn to use\n\r\nThis post shows the difference between lazy AI ",
+   "url": "https://www.instagram.com/p/DLmAY3RqKoH/"
+  },
+  {
+   "eng": 20253,
+   "likes": 17293,
+   "comments": 592,
+   "type": "Video",
+   "caption": "The truth behind viral reels \ud83d\udc47\n\nNobody knows the secret formula, but...\n\nAfter gaining +10M views myself and hundreds of millions for clients:\n\nI\u2019ve gotten a good idea about the formula...\n\n1\ufe0f\u20e3Luck (1%): You can believe that luck or the algorithm is the reason for your failure, a",
+   "url": "https://www.instagram.com/p/C3hOcUQNUsN/"
+  },
+  {
+   "eng": 19356,
+   "likes": 17821,
+   "comments": 307,
+   "type": "Video",
+   "caption": "Here\u2019s what most people don\u2019t get about IG \ud83d\udc47\n\nDifferent formats are meant for different things:\n\nLet me explain...\n\nI categorise formats into 3 buckets:\n\n1\ufe0f\u20e3 Grow: Great for attracting a new audience\n2\ufe0f\u20e3 Nurture: Great for bonding with your audience\n3\ufe0f\u20e3 Sell: Great for selling to",
+   "url": "https://www.instagram.com/p/C26lPWgCmAb/"
+  },
+  {
+   "eng": 19040,
+   "likes": 1585,
+   "comments": 3491,
+   "type": "Sidecar",
+   "caption": "Comment \u201cBIO24\u201d and get your free guide\ud83d\udcac\n\n6 Step Process For The Perfect Instagram Bio:\n\n\u2705The purpose of the bio\n\ud83d\udc49and why people get it wrong\n\n\u2705Technical requirements of the bio\n\ud83d\udc49that most people don\u2019t know exist \n\n\u2705Proven template for a great bio\n\ud83d\udc49easy 3 step formula to apply fo",
+   "url": "https://www.instagram.com/p/C3E5ZSeCzrV/"
+  },
+  {
+   "eng": 18930,
+   "likes": 17030,
+   "comments": 380,
+   "type": "Image",
+   "caption": "7 lessons from 7M followers on Instagram...\n\nIn the last decade, social media has changed a lot\u2026 \n\nBut change is a good thing. Let me explain:\n\nChange is the only way for Instagram to stay relevant...\n\nShort-form videos exploded because people love them.\n\nInstagram saw that, impl",
+   "url": "https://www.instagram.com/p/DGhqlNStudK/"
+  },
+  {
+   "eng": 18373,
+   "likes": 15738,
+   "comments": 527,
+   "type": "Sidecar",
+   "caption": "Here's a super quick way to level up your content \u2705\n\nProper text alignment \n\nIt sounds basic, but understanding this can change everything\n\nEspecially on social media, where the vast majority of the content isn't READ\n\nIt's important to make your posts as easy to scan as possible",
+   "url": "https://www.instagram.com/p/C6vGzgJMp-k/"
+  },
+  {
+   "eng": 18241,
+   "likes": 16691,
+   "comments": 310,
+   "type": "Sidecar",
+   "caption": "\ud83d\ude80 The ULTIMATE Instagram Guide for 2025 is HERE! \ud83d\ude80\n\nAnd it combines the best content from @marketingharry and @thelucasokeefe \n\nIf you want to grow, engage, and stay consistent on Instagram this year, this guide has EVERYTHING you need:\n\n\u2705 Content Strategy \u2013 What to post, when to",
+   "url": "https://www.instagram.com/p/DFqUtiaxm2l/"
+  },
+  {
+   "eng": 17790,
+   "likes": 16455,
+   "comments": 267,
+   "type": "Sidecar",
+   "caption": "Instagram in 2025 is not what you expect\u2026\n\nIt\u2019s a different beast\n\nNot just from last year - from last month\n\nAnd no - it\u2019s not just about the algorithm\n\nThe entire platform is evolving in real time\n\nNew features. New rules. New ways attention works\n\nIt may sound scary at first -",
+   "url": "https://www.instagram.com/p/DK1FFtPiVS4/"
+  },
+  {
+   "eng": 17455,
+   "likes": 16425,
+   "comments": 206,
+   "type": "Video",
+   "caption": "People pay me thousands for this strategy \ud83d\udc47\n\nThroughout the years, I\u2019ve grown more than 7M followers, and I\u2019ve come to realise the following:\n\nThe number 1 most important part of growth is your content strategy\u2026\n\nThat\u2019s why you must nail it \ud83d\udd28\nThat\u2019s why I\u2019ve also made this post; ",
+   "url": "https://www.instagram.com/p/C6xrJ0SC9OK/"
+  },
+  {
+   "eng": 17057,
+   "likes": 5022,
+   "comments": 2407,
+   "type": "Sidecar",
+   "caption": "Comment \"MAIL\" to join the newsletter\ud83d\udcac\n\nOn January 14th, I launched my newsletter; inside it, you can find: \n\n\u2705Profile Transformations\n\u2705Viral Post Breakdowns\n\u2705Marketing Tools\n\nThis carousel is a small glimpse of the value you could receive weekly in your inbox\n\nNot to mention tha",
+   "url": "https://www.instagram.com/p/C2T-PVfoenc/"
+  },
+  {
+   "eng": 14998,
+   "likes": 4818,
+   "comments": 2036,
+   "type": "Sidecar",
+   "caption": "How I posted every day for 1400 days\u2026\n\nMy biggest flex on social media is not that\u2026\n\n(humble brag incoming)\n\n1\ufe0f\u20e3I have reached 50M people\n2\ufe0f\u20e3Or that I\u2019ve grown 7M followers for clients \n3\ufe0f\u20e3Or that I grew 170K followers myself in 2023\n\nBut it\u2019s the fact that I\u2019ve posted every day ",
+   "url": "https://www.instagram.com/p/C34ZPLCCoSm/"
+  },
+  {
+   "eng": 14897,
+   "likes": 6057,
+   "comments": 1768,
+   "type": "Sidecar",
+   "caption": "I\u2019ve spent 6+ years mastering carousels\u2026\n\r\nHere\u2019s everything I wish I knew earlier:",
+   "url": "https://www.instagram.com/p/DWyF5ujDoIp/"
+  },
+  {
+   "eng": 14721,
+   "likes": 12416,
+   "comments": 461,
+   "type": "Sidecar",
+   "caption": "The difference between Ugly and Viral IG Carousels\u2026\n\r\nFrom someone who has made 2500+ carousels:",
+   "url": "https://www.instagram.com/p/DV8IjYyDBul/"
+  },
+  {
+   "eng": 14691,
+   "likes": 13146,
+   "comments": 309,
+   "type": "Image",
+   "caption": "Instagram has changed\u2026\n\r\nHere are 7 trends I see in 2026 as someone who has grown 10M followers",
+   "url": "https://www.instagram.com/p/DVGGcVnjOX7/"
+  },
+  {
+   "eng": 13763,
+   "likes": 3773,
+   "comments": 1998,
+   "type": "Sidecar",
+   "caption": "100+ posts per week in 1 hour per day...\n\nIn the beginning, a single post used to take me hours\u2026\n\nI couldn\u2019t imagine creating 2 posts per day, let alone posting 100+ a month\n\nI vividly remember my routine:\n\n- I woke up around 7AM\n- I started work immediately\n- And if I was lucky,",
+   "url": "https://www.instagram.com/p/DFuKso-KioL/"
+  },
+  {
+   "eng": 13721,
+   "likes": 12721,
+   "comments": 200,
+   "type": "Sidecar",
+   "caption": "Save this ultimate guide to Instagram post sizes for 2026",
+   "url": "https://www.instagram.com/p/DSeavjZjGOq/"
+  },
+  {
+   "eng": 13250,
+   "likes": 4895,
+   "comments": 1671,
+   "type": "Sidecar",
+   "caption": "I got over 160,000 followers in 2023, here's how....\n\nIt comes down to simple math:\n\n1\ufe0f\u20e3How many people see your profile\n2\ufe0f\u20e3How many of those people follow your profile\n\nIt's simple (but that doesn't mean it's easy)\n\n\u2753How do you predictably get reach?\n\u2753How do you know if your pro",
+   "url": "https://www.instagram.com/p/C24BYASKOnU/"
+  },
+  {
+   "eng": 13198,
+   "likes": 8108,
+   "comments": 1018,
+   "type": "Sidecar",
+   "caption": "Look no further for all the best tips that @marketingharry and @thelucasokeefe have to offer.\n\nCollabs are a great way to bring together your knowledge with someone else\u2019s in your community and that\u2019s what we\u2019ve done here. These are 20 (yes 20!) of our best performing resources, ",
+   "url": "https://www.instagram.com/p/DBjShKJA7ix/"
+  },
+  {
+   "eng": 12130,
+   "likes": 10275,
+   "comments": 371,
+   "type": "Sidecar",
+   "caption": "Instantly get more engagement on your next post...\n\nSomething most beginners overlook:\n\nText alignment.\n\nIt seems simple\n\nBut getting this right changes everything\n\nEspecially on social media, where people scan, not read\n\nYour goal is to make posts effortless to follow\n\nEasy to d",
+   "url": "https://www.instagram.com/p/DP8FXBwimkt/"
+  },
+  {
+   "eng": 12120,
+   "likes": 10725,
+   "comments": 279,
+   "type": "Video",
+   "caption": "F*%k Quality content \u2013 \u200b\u200bdo this instead\ud83d\udc47\n\n Most people use \u201cquality\u201d as an excuse to post less content\u2026\n\n But the truth is, if you focus exclusively on quality you\u2019re doing it wrong, here\u2019s why\u2026\n\n 0\ufe0f\u20e3Parkinson\u2019s Law - work expands to fill the time allotted for completion. If you",
+   "url": "https://www.instagram.com/p/CyFf8brti-d/"
+  },
+  {
+   "eng": 11795,
+   "likes": 9320,
+   "comments": 495,
+   "type": "Image",
+   "caption": "I wish more creators understood this about social media growth\u2026\n\r\nYour first 100 posts will probably suck\u2026\n\r\nAnd that\u2019s not a problem, that\u2019s the process\n\r\nThose posts aren\u2019t for going viral. They\u2019re for building skill, speed, and confidence\n\r\nThey\u2019re the tuition fee you pay to g",
+   "url": "https://www.instagram.com/p/DN7VgUZDI10/"
+  }
+ ],
+ "top_reels": [
+  {
+   "plays": 6721434,
+   "views": 2399384,
+   "likes": 50728,
+   "comments": 1639,
+   "caption": "Comment BOT24 for more tools + AI prompts \ud83e\udd16\n\nIt used to take me 8+ hours per post; now I make 8 posts before 9 AM \n \nIt is largely because I have developed processes around the tools I use\u2026\n\nAnd in re",
+   "url": "https://www.instagram.com/p/C6DQGODie64/"
+  },
+  {
+   "plays": 1965823,
+   "views": 669098,
+   "likes": 44386,
+   "comments": 389,
+   "caption": "15 Effective Story Ideas Below \ud83d\udc47\n\nStories are your door to connecting with your followers...\n\nI\u2019ve personally spoken with Meta on the power of stories for:\n\n\u2705Monetisation\n\u2705Increasing your post-engagem",
+   "url": "https://www.instagram.com/p/CzLIgQ2tB55/"
+  },
+  {
+   "plays": 1375362,
+   "views": 417552,
+   "likes": 17293,
+   "comments": 592,
+   "caption": "The truth behind viral reels \ud83d\udc47\n\nNobody knows the secret formula, but...\n\nAfter gaining +10M views myself and hundreds of millions for clients:\n\nI\u2019ve gotten a good idea about the formula...\n\n1\ufe0f\u20e3Luck (1",
+   "url": "https://www.instagram.com/p/C3hOcUQNUsN/"
+  },
+  {
+   "plays": 1350435,
+   "views": 467178,
+   "likes": 16425,
+   "comments": 206,
+   "caption": "People pay me thousands for this strategy \ud83d\udc47\n\nThroughout the years, I\u2019ve grown more than 7M followers, and I\u2019ve come to realise the following:\n\nThe number 1 most important part of growth is your conten",
+   "url": "https://www.instagram.com/p/C6xrJ0SC9OK/"
+  },
+  {
+   "plays": 1218773,
+   "views": 396287,
+   "likes": 17821,
+   "comments": 307,
+   "caption": "Here\u2019s what most people don\u2019t get about IG \ud83d\udc47\n\nDifferent formats are meant for different things:\n\nLet me explain...\n\nI categorise formats into 3 buckets:\n\n1\ufe0f\u20e3 Grow: Great for attracting a new audience\n",
+   "url": "https://www.instagram.com/p/C26lPWgCmAb/"
+  },
+  {
+   "plays": 759568,
+   "views": 255137,
+   "likes": 10725,
+   "comments": 279,
+   "caption": "F*%k Quality content \u2013 \u200b\u200bdo this instead\ud83d\udc47\n\n Most people use \u201cquality\u201d as an excuse to post less content\u2026\n\n But the truth is, if you focus exclusively on quality you\u2019re doing it wrong, here\u2019s why\u2026\n\n 0\ufe0f",
+   "url": "https://www.instagram.com/p/CyFf8brti-d/"
+  },
+  {
+   "plays": 735502,
+   "views": 225558,
+   "likes": 7134,
+   "comments": 236,
+   "caption": "Simple strategy for super effective content creation...\n\nThe same strategy I used to go from 8 hours per post\n\nTo 8 posts before 8AM...\n \nAnd it was breaking content creation into elements\nAnd batchin",
+   "url": "https://www.instagram.com/p/C7YTWIxiYuQ/"
+  },
+  {
+   "plays": 575864,
+   "views": 177943,
+   "likes": 5731,
+   "comments": 186,
+   "caption": "Save these post sizes for your 2025 content\u2026",
+   "url": "https://www.instagram.com/p/DECBI1FCY4Q/"
+  },
+  {
+   "plays": 311749,
+   "views": 73297,
+   "likes": 3493,
+   "comments": 309,
+   "caption": "Learn the signs of failure here \ud83d\udc47\n\nI\u2019ve helped thousands of people grow followers:\n\nAnd here\u2019s the hard truth\u2026\n\nGrowth is 80% a mental game\ud83d\udc47\n\nBecause no matter how talented you are, if you don\u2019t follo",
+   "url": "https://www.instagram.com/p/Cz-oJpuCDVz/"
+  },
+  {
+   "plays": 231690,
+   "views": 64711,
+   "likes": 3920,
+   "comments": 216,
+   "caption": "\u26d4\ufe0fWatch with AUDIO and read the captions \ud83d\udc47\n\nI\u2019ve spent years studying the algorithm; you can learn it in 20 seconds...\n\nBut before I share more, how do I know any of this?\n\nAside from: \n\n\ud83d\udd257+ million f",
+   "url": "https://www.instagram.com/p/CyAWDClNMXR/"
+  },
+  {
+   "plays": 157625,
+   "views": 27068,
+   "likes": 1204,
+   "comments": 792,
+   "caption": "Comment \u201cMUNCH\u201d & try this video creation tool \u2705\n\nThe easiest way to get more video views is by...\n\nPosting more videos (sounds easy)\n\nBut when a single video can take hours this is often challenging\u2026",
+   "url": "https://www.instagram.com/p/C4QUI1ciVcz/"
+  },
+  {
+   "plays": 123630,
+   "views": 41544,
+   "likes": 1031,
+   "comments": 157,
+   "caption": "The reality of content creation \ud83d\udc47\n\n What people think content creation is:\n\n- Just make one post\n\nWhat the reality is:\n\n- Research\n- Copywriting\n- Designing\n- Trend Jacking\n- Idea Generation\n- SEO on ",
+   "url": "https://www.instagram.com/p/C_m_t_iiKlF/"
+  },
+  {
+   "plays": 122551,
+   "views": 30581,
+   "likes": 1327,
+   "comments": 105,
+   "caption": "Copy this & grow on Instagram in 2025/6\ud83d\udc47\n\r\nAfter growing 8M followers for my clients, here\u2019s what I\u2019ve learned:\n\r\nContent is the number 1 driver of growth - without it, you will never get followers\n\r\n",
+   "url": "https://www.instagram.com/p/DRJc3vyjKZU/"
+  },
+  {
+   "plays": 113108,
+   "views": 31984,
+   "likes": 1636,
+   "comments": 154,
+   "caption": "STOP worrying about \u201cquality\u201d content, instead \ud83d\udc47\n\nI wish someone had told me this 1432 days ago when I first began, but:\n\nYour first posts will suck...\n\nAnd that\u2019s okay, here\u2019s why \ud83d\udc47\n\nContent creation",
+   "url": "https://www.instagram.com/p/C4AHophCMJ6/"
+  },
+  {
+   "plays": 112877,
+   "views": 39315,
+   "likes": 2325,
+   "comments": 238,
+   "caption": "A message for all content creators, listen up \ud83d\udc47\n\nI wish someone told me this 1322 days ago when I first began\u2026\n\nYour first posts will never be great, and that\u2019s okay. Here\u2019s why\ud83d\udc47\n\nContent creation is ",
+   "url": "https://www.instagram.com/p/CziTUjACORb/"
+  },
+  {
+   "plays": 112688,
+   "views": 32823,
+   "likes": 2169,
+   "comments": 1744,
+   "caption": "Comment \u201cBIO24\u201d & get my free guide \u26a0\ufe0f\n\nMost people get their Instagram BIO\u2019s wrong\u2026\nAnd a bad BIO can very well destroy your profile \n\nBut you don\u2019t have to be like most people \n\nGet my free guide wi",
+   "url": "https://www.instagram.com/p/C2y312yCtgt/"
+  },
+  {
+   "plays": 111261,
+   "views": 36173,
+   "likes": 1558,
+   "comments": 202,
+   "caption": "Here\u2019s what I found after 10,000 hours studying IG\ud83d\udc47\n\nIn the past decade of me doing marketing, social media has changed a ton...\n\nContrary to popular belief, change is good. Let me explain: \n\nChange c",
+   "url": "https://www.instagram.com/p/C8bP7oRC5zG/"
+  },
+  {
+   "plays": 109734,
+   "views": 28992,
+   "likes": 1376,
+   "comments": 221,
+   "caption": "5 Proven Reasons for Instagram Growth\ud83d\udc47\n\nAfter growing more than 160K followers in 2023\n\nAnd over 7M for clients from different niches\n\nThis is what I\u2019ve learned about IG growth \ud83d\udc47\n\n1\ufe0f\u20e3Luck (1%):\n\nAs mu",
+   "url": "https://www.instagram.com/p/C3zPotGikQt/"
+  },
+  {
+   "plays": 100697,
+   "views": 26596,
+   "likes": 1738,
+   "comments": 1047,
+   "caption": "Read the caption and copy my exact strategy \ud83d\udc47\n\nPosting daily can be a full time job\u2026\n\nIn the beginning, it was slow and painful taking me 8 hours per post\n\nBut now I can make 28 posts per month whilst",
+   "url": "https://www.instagram.com/p/Cxw16ect0QA/"
+  },
+  {
+   "plays": 98197,
+   "views": 26396,
+   "likes": 1664,
+   "comments": 231,
+   "caption": "It took me 10 yrs, you can learn it in 30 seconds\ud83d\udc47\n\nSocial media marketing is a lot more about understanding PSYCHOLOGY than TECHNOLOGY, let me explain\u2026\n\nHere is an example - the algorithm changes on ",
+   "url": "https://www.instagram.com/p/CyPye8vNkR7/"
+  },
+  {
+   "plays": 91625,
+   "views": 28171,
+   "likes": 1614,
+   "comments": 205,
+   "caption": "COPY my POWERFUL collaboration script \ud83d\udc47\n\nCollaborations are the most underrated growth tactic on Instagram, here\u2019s why:\n\nThere are 3 main reasons collaborations are so powerful...\n\n1\ufe0f\u20e3They raise your ",
+   "url": "https://www.instagram.com/p/CzS2PzhiSjP/"
+  },
+  {
+   "plays": 89886,
+   "views": 46166,
+   "likes": 1758,
+   "comments": 238,
+   "caption": "Read this and get better engagement on Instagram \ud83d\udc47\n\nHere\u2019s the harsh truth:\n\n\ud83d\udce3Most people have no idea why their posts win/lose\n\nThey throw spaghetti at the wall and hope something sticks \ud83c\udf5d \n\nIf that\u2019",
+   "url": "https://www.instagram.com/p/CxCi-QoNmCH/"
+  },
+  {
+   "plays": 88440,
+   "views": 26303,
+   "likes": 1374,
+   "comments": 277,
+   "caption": "15 minutes quickly turn into a few hours \ud83d\ude05\n\nBut hey, at least when we finally post that Reel it will be worth it as Instagram will push it, right??\n\nBig shoutout to @indiefilmmakers who have their own",
+   "url": "https://www.instagram.com/p/C0QpLtlCiwx/"
+  },
+  {
+   "plays": 88004,
+   "views": 27894,
+   "likes": 641,
+   "comments": 145,
+   "caption": "I massively respect everyone still hustling on IG.,.\n\n95% of the people who begin, quit within 30 days\n\nIf you are still going strong, you are a superhero\n\nShare this so more people learn this\u2026",
+   "url": "https://www.instagram.com/p/DBnhk6nCXlW/"
+  },
+  {
+   "plays": 87298,
+   "views": 24971,
+   "likes": 1537,
+   "comments": 352,
+   "caption": "It\u2019s never just 15 minutes\u2026\n\n#carousel #contentcreation #marketing #branding #socialmediamarketing",
+   "url": "https://www.instagram.com/p/C7a4HKQiFCX/"
+  },
+  {
+   "plays": 83709,
+   "views": 21422,
+   "likes": 1147,
+   "comments": 232,
+   "caption": "Comment BOT24 for more tools + AI prompts\n\nHow I\u2019ve posted daily for 1500 days straight... \n\nWhilst still running a full-time business: \n\nThe answer is simple \u2013 processes \n\nEach post is broken down in",
+   "url": "https://www.instagram.com/p/C7BICWNilJG/"
+  },
+  {
+   "plays": 82508,
+   "views": 21694,
+   "likes": 940,
+   "comments": 187,
+   "caption": "let\u2019s settle the debate of quality vs quantity \ud83d\udc47\n\nthere are 2 types of people on Instagram...\n \nType 1: People who believe QUANTITY of content is more important\nType 2: People who are wrong\n\u00a0\nLet me e",
+   "url": "https://www.instagram.com/p/C9ZCzvfCn-I/"
+  },
+  {
+   "plays": 81376,
+   "views": 22348,
+   "likes": 1025,
+   "comments": 158,
+   "caption": "Stop gambling on social media, learn this\ud83d\udc47\n\nHere\u2019s the harsh truth:\n\n\ud83d\udce3 The vast majority of people have no idea why their posts win/fail\n\nThey throw spaghetti at the wall and hope something sticks \ud83c\udf5d\n\n",
+   "url": "https://www.instagram.com/p/C4SI-ZMCVac/"
+  },
+  {
+   "plays": 79310,
+   "views": 22530,
+   "likes": 1097,
+   "comments": 242,
+   "caption": "Share this with a content creator \u2705\n\nThe more you cringe at your content \r\nThe more you have leveled-up, thus\u2026\n\r\nCringing at your content is the ultimate sign of growth\n\r\nAnd with the rapidly changing",
+   "url": "https://www.instagram.com/p/C2rJavgC63u/"
+  },
+  {
+   "plays": 78900,
+   "views": 18691,
+   "likes": 1159,
+   "comments": 124,
+   "caption": "Use this strategy and grow in 2025 \ud83d\udc47\n\nThroughout the years, I\u2019ve grown more than 7M followers, and I\u2019ve come to realise the following:\n\nThe number 1 most important part of growth is your content strat",
+   "url": "https://www.instagram.com/p/DEbv1WJCLWU/"
+  }
+ ],
+ "caption_signals": {
+  "asks_share": 198,
+  "link_in_bio": 4,
+  "emoji_arrow": 161,
+  "asks_comment": 218,
+  "question_hook": 176,
+  "asks_save": 329,
+  "numbered": 55,
+  "asks_follow": 86
+ },
+ "sample_top_post_comments": [
+  "This is exactly the kind of insight I discuss on Saanvi Innovations.",
+  "BOT 24",
+  "Bot24",
+  "Helpful \ud83d\ude4c",
+  "The surge in AI is overwhelming, but curating 27 solid recommendations + advanced prompts is massive. This reel alone motivated me to rethin",
+  "Book",
+  "Book",
+  "book",
+  "Book",
+  "Book",
+  "Definitely stealing thissss",
+  "\ud83d\ude4c\ud83d\udd25",
+  "@low_melow",
+  "So much Valuable educational content man! Love this! \ud83d\udc4f\ud83d\udd25",
+  "Love the creativity in this post \ud83d\udd25",
+  "IDEA",
+  "\ud83d\udcc8\ud83d\ude4f",
+  "Idea",
+  "Idea",
+  "Idea",
+  "Book",
+  "Book",
+  "Book",
+  "Book",
+  "Book",
+  "What is the 40/30/20 ratio formats. Anyone knows about it please tell me",
+  "New insta is rubbish. Too many ads. Not enough \u2018insta\u2019 and too much \u2018oldsta\u2019. Who wants to see posts 3 days after the event? And you have to",
+  "if I had 10000 hours to invest, instagram would be my last choice",
+  "The thing posts like these don't account for is the fact that social media is built on niches now. You can't just apply this cookie-cutter p",
+  "Old old Instagram was better",
+  "Bot24",
+  "BOT24",
+  "BIO24",
+  "Bot24",
+  "BOT24",
+  "BOT24",
+  "BOOK",
+  "BOOK",
+  "Book",
+  "BOT24"
+ ]
+}

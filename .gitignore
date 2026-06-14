@@ -1,0 +1,19 @@
+# secrets / internal state (contains API token)
+HANDOFF.md
+
+# heavy raw + intermediate artifacts (not for publish)
+media/
+raw/
+ocr/
+transcripts/
+.ocr-venv/
+bin/
+analysis/by_domain/
+analysis/corpus.jsonl
+
+# os cruft
+.DS_Store
+**/.DS_Store
+ocr_run.log
+singles_ocr.log
+nohup.out
